@@ -1,4 +1,9 @@
 /** @odoo-module **/
+/** 
+    Copyright 2026 Saïd Maktabi
+    License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html)
+**/
+
 
 import { standardFieldProps } from "@web/views/fields/standard_field_props";
 import { registry } from "@web/core/registry";

@@ -1,4 +1,8 @@
 /** @odoo-module **/
+/** 
+    Copyright 2026 Saïd Maktabi
+    License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html)
+**/
 
 import { Component, onMounted, onWillUnmount, onWillUpdateProps, useRef } from "@odoo/owl";
 import { useService } from "@web/core/utils/hooks";
