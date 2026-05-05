@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="web_code_editor.CodeEditor" owl="1">
+        <div class="o_code_editor">
+            <textarea t-ref="editor"/>
+        </div>
+    </t>
+
+    <t t-name="web_code_editor.CodeEditorField" owl="1">
+        <div class="o_field_code_editor w-100">
+            <CodeEditor
+                value="value"
+                readonly="props.readonly"
+                executionContext="executionContext"
+                onChange.bind="onChange"
+            />
+        </div>
+    </t>
+
+</templates>

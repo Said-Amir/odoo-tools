@@ -1,0 +1,52 @@
+.o_field_code_editor,
+.o_code_editor {
+    width: 100%;
+}
+
+.o_field_code_editor {
+    min-width: 0;
+}
+
+.o_code_editor {
+    border: 1px solid #d6dbe1;
+    border-radius: 6px;
+    background: #fff;
+    overflow: auto;
+    resize: vertical;
+    height: 220px;
+    min-height: 160px;
+}
+
+.o_code_editor .CodeMirror {
+    height: 100%;
+    min-height: 160px;
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    background: #fff;
+}
+
+.o_code_editor .CodeMirror-scroll {
+    min-height: 160px;
+}
+
+.o_code_editor .CodeMirror-gutters {
+    background: #f8f9fa;
+    border-right: 1px solid #e9ecef;
+}
+
+.o_code_editor .CodeMirror-linenumber {
+    color: #6c757d;
+}
+
+.o_code_editor .CodeMirror-focused {
+    outline: none;
+}
+
+.CodeMirror-hints {
+    z-index: 1080;
+    font-size: 13px;
+}
